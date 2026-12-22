@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "@sanity/mutate": "workspace:*",
-    "@shikijs/vitepress-twoslash": "^4.7.0",
+    "@shikijs/vitepress-twoslash": "^4.6.0",
     "@types/markdown-it": "^14.2.0",
     "typescript": "^6.0.3",
     "vitepress": "^2.0.0-alpha.21",
