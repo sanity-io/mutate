@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@isaacs/ttlcache':
-        specifier: ^2.1.5
-        version: 2.1.5
+        specifier: ^3.0.1
+        version: 3.0.1
       '@sanity/client':
         specifier: ^8.17.0
         version: 8.17.0(vitest@5.1.1)
@@ -694,8 +694,8 @@ packages:
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
 
-  '@isaacs/ttlcache@2.1.5':
-    resolution: {integrity: sha512-VwGZqqjAWPICTmxUZnbpEfO60LhPWzquik+bmyXGY7pYRn6diEvCI5i6Ca+J6o2y4vS73HrpuMTo2dOvUevH8w==}
+  '@isaacs/ttlcache@3.0.1':
+    resolution: {integrity: sha512-4KL9XD6VeO2zF16/hBe9HE+XfqDNGIfhdYq7VTCEYuv8H7hE5AEVBCojZ5ica3+D1CtxfLF1ATMNGmW6sbCWFQ==}
     engines: {node: '>=12'}
 
   '@jridgewell/gen-mapping@0.3.13':
@@ -4596,7 +4596,7 @@ snapshots:
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
-  '@isaacs/ttlcache@2.1.5': {}
+  '@isaacs/ttlcache@3.0.1': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
