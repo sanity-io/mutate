@@ -78,7 +78,7 @@
   },
   "browserslist": "extends @sanity/browserslist-config",
   "dependencies": {
-    "@isaacs/ttlcache": "^2.1.5",
+    "@isaacs/ttlcache": "^3.0.2",
     "@sanity/client": "^8.17.0",
     "@sanity/diff-match-patch": "^3.2.1",
     "@sanity/uuid": "^3.0.3",
