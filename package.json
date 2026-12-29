@@ -92,7 +92,7 @@
     "@sanity/pkg-utils": "^14.3.7",
     "@sanity/prettier-config": "^3.0.0",
     "@types/diff-match-patch": "^1.0.36",
-    "@typescript-eslint/parser": "^8.78.0",
+    "@typescript-eslint/parser": "^8.77.0",
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/ui": "^5.1.2",
     "eslint": "^10.17.0",
@@ -108,7 +108,7 @@
     "std-env": "^4.3.0",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.78.0",
+    "typescript-eslint": "^8.77.0",
     "vitest": "^5.1.2",
     "xstate": "^5.33.5"
   },
